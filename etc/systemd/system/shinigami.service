@@ -1,0 +1,17 @@
+[Unit]
+Description=Shinigami de Memória — monitor de RAM/swap com alertas no Discord
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=SEU_USUARIO
+WorkingDirectory=/caminho/para/shinigami
+EnvironmentFile=/caminho/para/shinigami/.env
+ExecStart=/usr/bin/python3 /caminho/para/shinigami/shinigami.py
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target
