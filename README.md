@@ -1,5 +1,7 @@
 # Shinigami de Memória
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Monitor passivo de RAM e swap para Arch Linux com alertas remotos via Discord (embeds e gráficos de barras).
 
 Diferente de utilitários como o **earlyoom** ou o **systemd-oomd** (que intervêm matando processos automaticamente), e de monitores de terminal interativos como o **btop** ou **htop** (que exigem terminal aberto o tempo todo), o **Shinigami apenas avisa**. Ele monitora silenciosamente em segundo plano e notifica seu Discord quando a máquina atinge níveis críticos, anexando um gráfico gerado sob demanda para você decidir o que fechar com calma antes do sistema travar.
@@ -164,4 +166,4 @@ shinigami/
 
 ## Licença
 
-Distribuído sob a licença MIT. Consulte o arquivo `LICENSE` para mais detalhes.
+Este projeto é distribuído sob os termos da licença **MIT**. Consulte o arquivo [LICENSE](LICENSE) para obter o texto integral da licença.
