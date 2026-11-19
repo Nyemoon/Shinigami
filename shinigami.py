@@ -72,7 +72,7 @@ WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 
 INTERVALO   = 10    # segundos entre leituras
 LIMITE_RAM  = 85    # % de RAM para alertar
-LIMITE_SWAP = 50    # % de swap para alertar
+LIMITE_SWAP = 70    # % de swap para alertar
 COOLDOWN    = 300   # segundos entre alertas de pressão (time.monotonic)
 
 # Todos os aplicativos mapeados para monitoramento do sistema
@@ -469,7 +469,7 @@ def main() -> None:
 
         # Pressão de memória
         agora = time.monotonic()
-        if (ram > LIMITE_RAM or swap > LIMITE_SWAP) and agora - ultimo_alerta > COOLDOWN:
+        if (ram >= LIMITE_RAM or swap >= LIMITE_SWAP) and agora - ultimo_alerta > COOLDOWN:
             top    = sorted(memoria.items(), key=lambda x: x[1], reverse=True)[:5]
             imagem = gerar_grafico(top)
             enviar_embed(embed_alerta(ram, swap, top, imagem is not None), imagem=imagem)

@@ -65,8 +65,8 @@ O script carrega o `.env` local automaticamente ao iniciar. Variáveis pré-defi
 | Constante | Padrão | Descrição |
 |---|---|---|
 | `INTERVALO` | `10` | Intervalo em segundos entre cada checagem |
-| `LIMITE_RAM` | `85` | Porcentagem de RAM para acionar o alerta |
-| `LIMITE_SWAP` | `50` | Porcentagem de Swap para acionar o alerta |
+| `LIMITE_RAM` | `85` | Porcentagem de RAM para acionar o alerta (>= 85%) |
+| `LIMITE_SWAP` | `70` | Porcentagem de Swap para acionar o alerta (>= 70%) |
 | `COOLDOWN` | `300` | Tempo mínimo em segundos entre alertas de pressão |
 
 ---
